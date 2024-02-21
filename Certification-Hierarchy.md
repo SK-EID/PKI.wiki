@@ -1,4 +1,4 @@
-# Changes in certification hierarchy 2024
+# Changes in certification hierarchy 2024?
 ## What will change in CA hierarchy
 
 SK’s certification authority (CA) chain named EECCRCA (Estonian Certification Centre Root CA) has been in use since 2010 and will be valid until end of 2030. This trusted CA chain will be replaced with new root certificate, together with new intermediate certificates. The new CA chain is already in use for SKs Timestamping service. 
