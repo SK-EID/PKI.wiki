@@ -103,7 +103,7 @@ All e-services, applications and information systems using directly or indirectl
 
 ## What are the key aspects to consider in order to keep everything working and be ready on time? 
 1. Make sure that new CA certificates in your information system are supported/trusted. 
-1. When available, get test certificate or a token with certificate issued by new CA and test with Your application/service. 
+1. When available, get test certificate or a token with certificate issued by new CA and test with your application/service. 
 1. Most Estonian specific libraries (for example [digidoc4j](https://github.com/open-eid/digidoc4j/wiki) or [libdigidocpp](https://github.com/open-eid/libdigidocpp/wiki)) use validation logic built on top of EU Trusted List. Therefore, no changes are foreseen if using these.
 
 _NB! solutions which use custom trust store for certificates instead of EU Trusted List may need to be configured._
