@@ -80,4 +80,17 @@ ORG 2021 will be taken into use with the following deadlines:
 * test environment: **04.03.2024** 
 * production environment: **09.04.2024**  
 
+![Figure 4: KLASS3-SK 2016 CA switch to ORG 2021E CA](https://github.com/SK-EID/PKI/blob/main/images/ORG-ID_2021_v1.PNG)
 
+_Figure 4: KLASS3-SK 2016 CA switch to ORG 2021E CA_
+
+## Will something change also in end-entity certificates? 
+
+Slightly, considered as low impact changes. End-entity certificates for organisation (eSeal, Auth, Crypto), personal certificates for Smart-ID and Mobile-ID service: 
+* Signature algorithm – sha256ECDSA will be used in ECC CA issued certificates and sha256RSA will be used in RSA CA chain (secondary). 
+* Issuer – as certificates are issued by new CAs, then logically the Issuer subject DN (distinguished name) is set according to corresponding CA. 
+
+## What validation methods will be available for new CAs?
+Both OCSP (Online Certificate Status Protocol) and CRL (Certificate Revocation List), will be available.
+
+It is important to note that not all CRL’s and OCSP URL-s are yet published. Will be done timely before CA is taken into use for test or production.   
