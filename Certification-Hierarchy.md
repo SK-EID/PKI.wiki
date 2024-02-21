@@ -110,7 +110,7 @@ _NB! solutions which use custom trust store for certificates instead of EU Trust
 
 In general, following the timeline mentioned in the section [When will the change come into effect?](https://github.com/SK-EID/PKI/wiki/Certification-Hierarchy#when-will-the-change-come-into-effect) it is wise to add support of all issuing CAs at once (if needed), to be ready to support the changes ahead! 
 
-## Does ID-card PKI chain changes also (EE-GovCA 2018)?
+## Does ID-card PKI chain (EE-GovCA 2018) changes also?
 No, current root certificate named EE-GovCA2018 together with ESTEID2018 intermediate CA, which is used for issuing digital certificates for ID1 type of documents (ID-cards, digi-ID, etc.), stays as it is. No changes expected there! 
 
 ## What will happen with current PKI hierarchy (EE Certification Centre Root CA), will it be terminated? 
