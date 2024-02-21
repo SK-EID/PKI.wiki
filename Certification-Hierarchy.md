@@ -1,1 +1,83 @@
 # Changes in certification hierarchy
+## What changes in CA hierarchy
+
+SK’s certification authority (CA) chain named EECCRCA (Estonian Certification Centre Root CA) has been in use since 2010 and will be valid until end of 2030. This trusted CA chain will be replaced with new root certificate, together with new intermediate certificates. The new CA chain is already in use for SKs Timestamping service. 
+See figure 1 for current setup and figure 2 for new CA chains. 
+![Figure 1: Current CA chain   ](https://github.com/SK-EID/PKI/blob/main/images/EECCRCA_PKI_picture.png)
+_Figure 1: Current CA chain_
+
+
+![Figure 2: New CA chain ](https://github.com/SK-EID/PKI/blob/main/images/ROOT_G1_picture.png)
+_Figure 2: New CA chain_
+
+## Why are all these changes necessary in overall? 
+This change can be considered as regular transition in PKI (Public Key infrastructure) ecosystem. Of course, there are several reasons for it in detail, like: 
+* EECCRCA root CA together with intermediate CA’s will be expiring 2030. So therefore, to ensure the sustainability for certificate management of associated services, it is inevitable to take new CA chain into use. 
+* Cryptography – EECCRCA, as it is made in 2010, uses still SHA1 algorithm, what shouldn’t be used. Although its intermediate CA’s use already more secure algorithms. 
+So new ROOT G1 certification chain uses even more secure and mature cryptographic algorithms. Both ECC (Elliptic Curve Cryptography) and RSA will be used. 
+Moving to new PKI hierarchy and using more secure key lengths adds more security and helps to preserve the integrity. 
+
+## Why is there two new root certificates and double intermediate certificates? 
+True, there are a pair of each certificate for root and for intermediate certificates. One is based on ECC cryptography and the another on is using RSA. The idea behind it, is to create and have “_hot standby_” backup CA hierarchy, what could be taken into use, if for example, some flaws are detected in one cryptographic algorithm. By having both already implemented and trusted in the PKI ecosystem, makes it easy to take another into use in shortest timeframe possible. 
+Now important is to note, that **certificates will be issued from one issuing CA at a time - ECC will be the primary issuing CA**! RSA is backup and does not actively issue end-entity certificates. 
+
+CA’s are distinguishable by looking CA common name in the subject field, following “E” or “R” in the end. For example: 
+* SK ID Solutions EID-Q 2021**E** – this is based on ECC, 521 length key; 
+* SK ID Solutions EID-Q 2021**R** – this is based on RSA, 4094 length key. 
+
+The same logic goes for all other root and intermediate CA’s. 
+
+Of course, opening the certificate in detail, there are more specific hints, what algorithm is being used. See below comparison on ROOT G1E and ROOT G1R certificate:  
+![Figure 3: Comparison of Root G1E and G1R certificates](https://github.com/SK-EID/PKI/blob/main/images/root_G1_compare.PNG)
+
+_Figure 3: Comparison of Root G1E and G1R certificates_
+
+## Where can I find new root and intermediate certificates? 
+New root certificates and intermediate certificates can be found/downloaded from SK’s repository here [https://www.skidsolutions.eu/resources/certificates/](https://www.skidsolutions.eu/resources/certificates/). 
+
+Here are direct certificate download links for production environment: 
+
+**ROOT certificates:**
+* [SK ID Solutions ROOT G1E ](https://c.sk.ee/SK_ID_Solutions_ROOT_G1E.der.crt)
+* [SK ID Solutions ROOT G1R](https://c.sk.ee/SK_ID_Solutions_ROOT_G1R.der.crt)
+
+**Intermediate CA certificates:**
+* [SK ID Solutions EID-Q 2021E ](https://c.sk.ee/EID_Q_2021E.der.crt)
+* [SK ID Solutions EID-Q 2021R](https://c.sk.ee/EID_Q_2021R.der.crt)
+* [SK ID Solutions ORG 2021E ](https://c.sk.ee/ORG_2021E.der.crt)
+* [SK ID Solutions ORG 2021R](https://c.sk.ee/ORG_2021R.der.crt)
+* [SK ID Solutions EID-NQ 2021E](https://c.sk.ee/EID_NQ_2021E.der.crt)
+* [SK ID Solutions EID-NQ 2021R](https://c.sk.ee/EID_NQ_2021R.der.crt)
+
+Intermediate CAs not yet created: 
+* SK ID Solutions EID-Q 2024E – available during Q2-Q3 
+* SK ID Solutions EID-Q 2024R - available during Q2-Q3 
+
+Also TEST environment CA certificates are available in same repository link, under [Test certificates tab](https://www.skidsolutions.eu/resources/certificates/#Test-certificates).
+
+## What about new certificates being in Estonian TL (Trusted List)? 
+Intermediate certificates SK ID Solutions EID-Q 2021E, SK ID Solutions EID-Q 2021R, SK ID Solutions ORG 2021E, and SK ID Solutions ORG 2021R are already added in the [EE Trusted List](https://sr.riik.ee/tsl/estonian-tsl.xml) ([EU Trusted List](https://eidas.ec.europa.eu/efda/tl-browser/#/screen/tl/EE/1)).
+
+Root certificate is not being added in TL. 
+
+Test certificates are added into test Trusted List [https://open-eid.github.io/test-TL/](https://open-eid.github.io/test-TL/). 
+
+Trusted List is managed by RIA (Estonian Information System Authority). 
+
+## When will the change come into effect? 
+
+To disperse the potential impact on services, we have decided to gradually take new intermediate CAs into use during 2024. For all intermediate CA’s SK will send notification directly to customers base, and for others information will be updated here under this Github space, when exact dates are put in place. 
+
+In grand plan, it is currently predictable quarterly: 
+
+![Figure: PKI timeline](https://github.com/SK-EID/PKI/blob/main/images/PKI_timeline_v1.png)
+
+_Figure 4: PKI timeline_
+
+The first one in the row is ORG 2021 which is used for issuing organisation certificates (legal persons) like eSeal, Authentication and Encryption certificates. 
+
+ORG 2021 will be taken into use with the following deadlines:
+* test environment: 04.03.2024 
+* production environment: 09.04.2024  
+
+
