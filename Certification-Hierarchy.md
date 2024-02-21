@@ -93,4 +93,26 @@ Slightly, considered as low impact changes. End-entity certificates for organisa
 ## What validation methods will be available for new CAs?
 Both OCSP (Online Certificate Status Protocol) and CRL (Certificate Revocation List), will be available.
 
-It is important to note that not all CRL’s and OCSP URL-s are yet published. Will be done timely before CA is taken into use for test or production.   
+It is important to note that not all CRL’s and OCSP URL-s are yet published. Will be done timely before CA is taken into use for test or production.
+
+## Who will be affected by this change? 
+All e-services, applications and information systems using directly or indirectly certificates issued by, including but not limited to: 
+* X-road users (security servers) – X-road ecosystem uses eSeal and Authentication certificates. New issuing CA ORG2021E will be configured in X-road ecosystem by RIA (Estonian Information System Authority). Further changes regard X-road will be done/guided by RIA. 
+* validation & signing solution providers
+* solutions which use custom trust store for certificates instead of EU Trusted List 
+
+## What are the key aspects to consider in order to keep everything working and be ready on time? 
+1. Make sure that new CA certificates in your information system are supported/trusted. 
+1. When available, get test certificate or a token with certificate issued by new CA and test with Your application/service. 
+1. Most Estonian specific libraries (for example [digidoc4j](https://github.com/open-eid/digidoc4j/wiki) or [libdigidocpp](https://github.com/open-eid/libdigidocpp/wiki)) use validation logic built on top of EU Trusted List. Therefore, no changes are foreseen if using these.
+
+_NB! solutions which use custom trust store for certificates instead of EU Trusted List may need to be configured._
+
+In general, following the timeline mentioned in the section **When will the change come into effect?** it wise to add support of all issuing CAs at once (if needed), to be ready to support the changes ahead! 
+
+## When will the change come into effect? 
+No, current root certificate named EE-GovCA2018 together with ESTEID2018 intermediate CA, what is used for issuing digital certificates for ID1 type of documents (ID-cards, digi-ID, etc.), stays as it is. No changes expected there! 
+
+## What will happen with current PKI hierarchy (EE Certification Centre Root CA), will it be terminated? 
+The certificates issued under EECCRCA hierarchy, followed by the intermediate CAs, will be served until expiry of the last certificate issued by it. 
+ 
