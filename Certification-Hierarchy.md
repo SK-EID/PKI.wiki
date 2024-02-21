@@ -10,7 +10,7 @@ _Figure 1: Current CA chain_
 ![Figure 2: New CA chain ](https://github.com/SK-EID/PKI/blob/main/images/ROOT_G1_picture.png)
 _Figure 2: New CA chain_
 
-## Why are all these changes necessary in overall? 
+## Why are all these changes necessary overall? 
 This change can be considered as regular transition in PKI (Public Key infrastructure) ecosystem. Of course, there are several reasons for it in detail, like: 
 * EECCRCA root CA together with intermediate CA’s will be expiring 2030. So therefore, to ensure the sustainability for certificate management of associated services, it is inevitable to take new CA chain into use. 
 * Cryptography – EECCRCA, as it is made in 2010, uses still SHA1 algorithm, what shouldn’t be used. Although its intermediate CA’s use already more secure algorithms. 
