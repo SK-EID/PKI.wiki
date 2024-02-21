@@ -108,7 +108,7 @@ All e-services, applications and information systems using directly or indirectl
 
 _NB! solutions which use custom trust store for certificates instead of EU Trusted List may need to be configured._
 
-In general, following the timeline mentioned in the section [When will the change come into effect?](https://github.com/SK-EID/PKI/wiki/Certification-Hierarchy#when-will-the-change-come-into-effect) it wise to add support of all issuing CAs at once (if needed), to be ready to support the changes ahead! 
+In general, following the timeline mentioned in the section [When will the change come into effect?](https://github.com/SK-EID/PKI/wiki/Certification-Hierarchy#when-will-the-change-come-into-effect) it is wise to add support of all issuing CAs at once (if needed), to be ready to support the changes ahead! 
 
 ## When will the change come into effect? 
 No, current root certificate named EE-GovCA2018 together with ESTEID2018 intermediate CA, which is used for issuing digital certificates for ID1 type of documents (ID-cards, digi-ID, etc.), stays as it is. No changes expected there! 
