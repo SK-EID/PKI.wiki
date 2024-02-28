@@ -77,7 +77,7 @@ _Figure 4: PKI timeline_
 The first one in the row is ORG 2021 which is used for issuing organisation certificates (legal persons) like eSeal, Authentication and Encryption certificates. 
 
 ORG 2021 will be taken into use with the following deadlines:
-* test environment: **04.03.2024** 
+* test environment: **12.03.2024** 
 * production environment: **09.04.2024**  
 
 ![Figure 4: KLASS3-SK 2016 CA switch to ORG 2021E CA](https://github.com/SK-EID/PKI/blob/main/images/ORG-ID_2021_v1.PNG)
