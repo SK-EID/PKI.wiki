@@ -93,7 +93,7 @@ Slightly, considered as low impact changes. End-entity certificates for organisa
 ## What validation methods will be available for new CAs?
 Both OCSP (Online Certificate Status Protocol) and CRL (Certificate Revocation List), will be available.
 
-It is important to note that not all CRL’s and OCSP URL-s are yet published. Will be done timely before CA is taken into use for test or production.
+It is important to note that not all CRL’s and OCSP URL-s are yet published. Will be done timely before CA is taken into use for test or production. More information here: https://github.com/SK-EID/ocsp/wiki#sk-ocsp 
 
 ## Who will be affected by this change? 
 All e-services, applications and information systems using directly or indirectly certificates issued by, including but not limited to: 
