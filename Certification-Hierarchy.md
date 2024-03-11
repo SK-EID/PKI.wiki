@@ -114,4 +114,4 @@ In general, following the timeline mentioned in the section [When will the chang
 No, current root certificate named EE-GovCA2018 together with ESTEID2018 intermediate CA, which is used for issuing digital certificates for ID1 type of documents (ID-cards, digi-ID, etc.), stays as it is. No changes expected there! 
 
 ## What will happen with current PKI hierarchy (EE Certification Centre Root CA), will it be terminated? 
-The certificates that have already been issued under EECCRCA hierarchy, followed by the intermediate CAs, will be served until expiry of the last certificate issued by it. It means that after new certification chain is in use, no certificates will be issued from previous chain.
+The certificates that have already been issued under EECCRCA hierarchy, followed by the intermediate CAs, will be served until expiry of the last certificate issued by it. It means that after new certification chain is in use, no certificates will be issued from previous chain, but previously issued certificates will still remain valid unless specifically revoked.
