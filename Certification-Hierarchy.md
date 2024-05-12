@@ -23,7 +23,7 @@ Now important is to note, that **certificates will be issued from one issuing CA
 
 CA’s are distinguishable by looking CA common name in the subject field, following “E” or “R” in the end. For example: 
 * SK ID Solutions EID-Q 2021**E** – this is based on ECC, 521 length key; 
-* SK ID Solutions EID-Q 2021**R** – this is based on RSA, 4094 length key. 
+* SK ID Solutions EID-Q 2021**R** – this is based on RSA, 4096 length key. 
 
 The same logic goes for all other root and intermediate CA’s. 
 
