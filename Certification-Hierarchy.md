@@ -20,7 +20,7 @@ Moving to new PKI hierarchy and using more secure key lengths adds more security
 ## Why is there two new root certificates and double intermediate certificates? 
 True, there are a pair of each certificate for root and for intermediate certificates. One is based on ECC cryptography and the another on is using RSA. The idea behind it, is to create and have “_hot standby_” backup CA hierarchy, what could be taken into use, if for example, some flaws are detected in one cryptographic algorithm. By having both already implemented and trusted in the PKI ecosystem, makes it easy to take another into use in shortest timeframe possible. 
 
-** Important is to note, that certificates will be issued from one issuing CA at a time - ECC will be the primary issuing CA! RSA is a backup and does not actively issue end-entity certificates. **
+**Important is to note, that certificates will be issued from one issuing CA at a time - ECC will be the primary issuing CA! RSA is a backup and does not actively issue end-entity certificates.** 
 
 CA’s are distinguishable by looking CA common name in the subject field, following “E” or “R” in the end. For example: 
 * SK ID Solutions EID-Q 2021**E** – this is based on ECC, 521 length key; 
