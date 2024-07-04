@@ -71,7 +71,7 @@ To disperse the potential impact on services, we have decided to gradually take 
 
 In grand plan, it is currently predictable quarterly: 
 
-![Figure: PKI timeline](https://github.com/SK-EID/PKI/blob/main/images/PKI_timeline_v1.png)
+![Figure: PKI timeline](https://github.com/SK-EID/PKI/blob/main/images/PKI_timeline_v2.png)
 
 _Figure 4: PKI timeline_
 
