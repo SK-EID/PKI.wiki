@@ -11,15 +11,9 @@ _Figure 1: Current CA chain_
 _Figure 2: New CA chain_
 
 ## When will the change come into effect? 
-To disperse the potential impact on services, we have decided to gradually take new intermediate CAs into use during 2024. For all intermediate CA’s SK will send notification directly to customers base, and for others, information will be updated here under this Github space, when exact dates are put in place. 
-
-In the grand plan, it is currently predictable quarterly what issuing CAs will be taken into use for the services: 
-
-![Figure: PKI timeline](https://github.com/SK-EID/PKI/blob/main/images/PKI_timeline_v2.png)
-
-_Figure 4: PKI timeline_
-
-Plan in detail related to services:
+To disperse the potential impact on services, we have decided to gradually take new intermediate CAs into use during 2024 and or latest starting 2025. For all intermediate CA’s SK will send notifications directly to customer base and for others, information will be updated here under this Github space, when exact dates are put in place. 
+ 
+Plan in detail related to services and CA transition times:
 |CA name	|Transition time and status	|Related service|Additionl info|
 |:--------------|:--------------------|:--------|:----------|
 | SK TSA CA 2023E | 01.10.2023 - **IN USE** | Issuing CA for Timestamping Unit (TSU) certificate  | - |
