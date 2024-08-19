@@ -15,7 +15,7 @@ To disperse the potential impact on services, we have decided to gradually take 
  
 Plan in detail related to services and CA transition times:
 |CA name	|Transition time and status	|Related service|Additionl info|
-|:--------------|:--------------------|:--------|:----------|
+|-------------------|---------------------------|--------------|----------------|
 | SK TSA CA 2023E | 01.10.2023 - **IN USE** | Issuing CA for Timestamping Unit (TSU) certificate  | - |
 | ORG 2021E | 09.04.2024 - **IN USE** | The organisation certificates by type: e-Seal, Authentication and Encryption certificates.  | - |
 | EID-Q 2021E | 12.08.2024 - **IN USE** | Estonian Mobile-ID  | - |
