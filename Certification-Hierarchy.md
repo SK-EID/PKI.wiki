@@ -19,7 +19,7 @@ Plan in detail related to services and CA transition times:
 | SK TSA CA 2023E | 01.10.2023 - **IN USE** | Issuing CA for Timestamping Unit (TSU) certificate  | - |
 | ORG 2021E | 09.04.2024 - **IN USE** | The organisation certificates by type: e-Seal, Authentication and Encryption certificates.  | - |
 | EID-Q 2021E | 12.08.2024 - **IN USE** | Estonian Mobile-ID  | - |
-| EID-Q 2021E | Q3 2024 - IN PLANNING | Lithuanian Mobile-ID  | Exact transition date will be announced during week 34. |
+| EID-Q 2021E | 01.10.2024 - IN PLANNING | Lithuanian Mobile-ID  | LT Mobile-ID issuing CA will be switched on 01.10.2024  |
 | EID-NQ 2021E | Q4 2024 - IN PLANNING | Smart-ID non-qualified  | Exact transition date will be announced during Q3 2024 |
 | EID-Q 2024E | Q1 2025 - IN PLANNING | Smart-ID qualified  | Exact transition date will be announced during Q3-Q4 2024 |
 
