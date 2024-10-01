@@ -14,14 +14,14 @@ _Figure 2: New CA chain_
 To disperse the potential impact on services, we have decided to gradually take new intermediate CAs into use during 2024 and or latest starting 2025. For all intermediate CA’s SK will send notifications directly to customer base and for others, information will be updated here under this Github space, when exact dates are put in place. 
  
 Plan in detail related to services and CA transition times:
-|CA name	|Transition time and status	|Related service|Additionl info|
-|-------------------|---------------------------|--------------|----------------|
-| SK TSA CA 2023E | 01.10.2023 - **IN USE** | Issuing CA for Timestamping Unit (TSU) certificate  | - |
-| ORG 2021E | 09.04.2024 - **IN USE** | The organisation certificates by type: e-Seal, Authentication and Encryption certificates.  | - |
-| EID-Q 2021E | 12.08.2024 - **IN USE** | Estonian Mobile-ID  | - |
-| EID-Q 2021E | **01.10.2024 - IN USE** | Lithuanian Mobile-ID  | LT Mobile-ID issuing CA will be switched on 01.10.2024  |
-| EID-NQ 2021E | Q4 2024 - IN PLANNING | Smart-ID non-qualified  | Exact transition date will be announced during Q4 2024 |
-| EID-Q 2024E | Q1 2025 - IN PLANNING | Smart-ID qualified  | Exact transition date will be announced during Q4 2024 |
+|CA name	|Transition time |    Status	|Related service|Additionl info|
+|-------------------|-------------------------|-----------|--------------|----------------|
+| SK TSA CA 2023E | 01.10.2023 | DONE | Issuing CA for Timestamping Unit (TSU) certificate  | - |
+| ORG 2021E | 09.04.2024 | DONE | The organisation certificates by type: e-Seal, Authentication and Encryption certificates.  | - |
+| EID-Q 2021E | 12.08.2024 | DONE | Estonian Mobile-ID  | - |
+| EID-Q 2021E | 01.10.2024 | DONE | Lithuanian Mobile-ID  | LT Mobile-ID issuing CA will be switched on 01.10.2024  |
+| EID-Q 2024E | Q1 2025 | IN PROGRESS | Smart-ID qualified  | Exact transition date will be announced during Q4 2024 |
+| EID-NQ 2021E | Q4 2024 | IN PROGRESS | Smart-ID non-qualified  | Exact transition date will be announced during Q4 2024 |
 
 **SK updates this plan here on an ongoing basis if new information is available regarding the exact times of the transition.** 
 
