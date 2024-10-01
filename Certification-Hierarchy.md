@@ -65,10 +65,9 @@ Here are direct certificate download links for production environment:
 * [SK ID Solutions ORG 2021R](https://c.sk.ee/ORG_2021R.der.crt)
 * [SK ID Solutions EID-NQ 2021E](https://c.sk.ee/EID_NQ_2021E.der.crt)
 * [SK ID Solutions EID-NQ 2021R](https://c.sk.ee/EID_NQ_2021R.der.crt)
+* [SK ID Solutions EID-Q 2024E](https://c.sk.ee/EID_Q_2024E.der.crt)
+* [SK ID Solutions EID-Q](https://c.sk.ee/EID_Q_2024R.der.crt)
 
-Intermediate CAs not yet created: 
-* SK ID Solutions EID-Q 2024E – available during Q3-Q4 
-* SK ID Solutions EID-Q 2024R - available during Q3-Q4 
 
 Also TEST environment CA certificates are available in same repository link, under [Test certificates tab](https://www.skidsolutions.eu/resources/certificates/#Test-certificates).
 
