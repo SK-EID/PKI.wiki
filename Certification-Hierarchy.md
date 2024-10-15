@@ -20,8 +20,8 @@ Plan in detail related to services and CA transition times:
 | ORG 2021E | 09.04.2024 | DONE | The organisation certificates by type: e-Seal, Authentication and Encryption certificates.  | - |
 | EID-Q 2021E | 12.08.2024 | DONE | Estonian Mobile-ID  | - |
 | EID-Q 2021E | 01.10.2024 | DONE | Lithuanian Mobile-ID  | LT Mobile-ID issuing CA will be switched on 01.10.2024  |
-| EID-Q 2024E | Q1 2025 | IN PROGRESS | Smart-ID qualified  | Exact transition date will be announced during Q4 2024 |
-| EID-NQ 2021E | Q4 2024 | IN PROGRESS | Smart-ID non-qualified  | Exact transition date will be announced during Q4 2024 |
+| EID-Q 2024E | 27.11.2024 | IN PROGRESS | Smart-ID qualified  | Smart-ID issuing CA will be switched on 27.11.2024 |
+| EID-NQ 2021E | 27.11.2024 | IN PROGRESS | Smart-ID non-qualified  | Smart-ID issuing CA will be switched on 27.11.2024 |
 
 **SK updates this plan here on an ongoing basis if new information is available regarding the exact times of the transition.** 
 
