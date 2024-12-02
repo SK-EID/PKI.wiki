@@ -1,14 +1,4 @@
 # Changes in certification hierarchy 2024
-## What will change in CA hierarchy?
-
-SK’s certification authority (CA) chain named EECCRCA (Estonian Certification Centre Root CA) has been in use since 2010 and will be valid until end of 2030. This trusted CA chain will be replaced with new root certificate, together with new intermediate certificates. 
-See figure 1 for current setup and figure 2 for new CA chains. 
-![Figure 1: Current CA chain   ](https://github.com/SK-EID/PKI/blob/main/images/EECCRCA_PKI_picture.png)
-_Figure 1: Current CA chain_
-
-
-![Figure 2: New CA chain ](https://github.com/SK-EID/PKI/blob/main/images/ROOT_G1_picture.png)
-_Figure 2: New CA chain_
 
 ## When will the change come into effect? 
 To disperse the potential impact on services, we have decided to gradually take new intermediate CAs into use during 2024 and or latest starting 2025. For all intermediate CA’s SK will send notifications directly to customer base and for others, information will be updated here under this Github space, when exact dates are put in place. 
@@ -23,7 +13,20 @@ Plan in detail related to services and CA transition times:
 | EID-Q 2024E | 27.11.2024 | DONE | Smart-ID qualified  | - |
 | EID-NQ 2021E | 27.11.2024 | DONE | Smart-ID non-qualified  | - |
 
-**SK updates this plan here on an ongoing basis if new information is available regarding the exact times of the transition.** 
+**All changes have now been made and the ROOT G1 root certificate with intermediate certificates is used for all services.** 
+
+## What will change in CA hierarchy?
+
+SK’s certification authority (CA) chain named EECCRCA (Estonian Certification Centre Root CA) has been in use since 2010 and will be valid until end of 2030. This trusted CA chain will be replaced with new root certificate, together with new intermediate certificates. 
+See figure 1 for current setup and figure 2 for new CA chains. 
+![Figure 1: Current CA chain   ](https://github.com/SK-EID/PKI/blob/main/images/EECCRCA_PKI_picture.png)
+_Figure 1: Current CA chain_
+
+
+![Figure 2: New CA chain ](https://github.com/SK-EID/PKI/blob/main/images/ROOT_G1_picture.png)
+_Figure 2: New CA chain_
+
+
 
 
 ## Why are all these changes necessary overall? 
